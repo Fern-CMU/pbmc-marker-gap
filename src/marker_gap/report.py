@@ -18,6 +18,9 @@ input:checked + label{color:white;background:#00685e;border-color:#00685e}
 input:focus-visible + label{outline:3px solid #c3440d;outline-offset:2px}
 section{display:none;margin:.55rem 0 1rem;background:white;border-radius:12px;overflow:hidden}
 .scroll{overflow-x:auto}svg{width:100%;min-width:800px;height:auto;display:block}
+.key{display:flex;flex-wrap:wrap;gap:1.3rem;padding:1rem 3.4%;background:#e3f1ef;align-items:center}
+.key strong{font-size:1.45rem;color:#9a390e;letter-spacing:-.025em;padding-left:.35rem}
+.key span{white-space:nowrap}
 article{padding:1.3rem 3.4%;border-top:1px solid #dde7ea}
 table{border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap;width:100%}
 th,td{text-align:right;padding:.55rem .7rem}th:first-child,td:first-child{text-align:left}
@@ -58,18 +61,22 @@ def render(groups, cohort, source):
         controls.append(f'<input type="radio" name="profile" id="view-{key}" aria-controls="panel-{key}"{checked}>'
                         f'<label for="view-{key}">{label}</label>')
         styles.append(f'#view-{key}:checked ~ #panel-{key} {{display:block}}')
+        highlights = "".join(
+            f'<span>{r["marker"]}<strong>{float(r["zero_rate"]):.1%}</strong></span>'
+            for r in rows if r["marker"] in {"CD14", "CD19"})
         panels.append(f"""<section id="panel-{key}" aria-label="{label}">
+<div class="key"><b>Undetected RNA in high-tag cells / 高标签组 RNA 未检出率</b>{highlights}</div>
 <div class="scroll" tabindex="0">{draw(rows, cohort)}</div>
 <article><h2>{label} · {int(rows[0]["n"]):,} eligible cells / 纳入细胞</h2>
 <div class="scroll" tabindex="0">{table(rows)}</div>
 <p class="note">All cells tied at the cutoff enter the group. Extra ties count cells beyond the target size.
-<br>门槛处同分的细胞全部纳入。并列多入组人数指实际人数超过预定人数的部分。</p></article></section>""")
+<br>门槛处并列的细胞全部纳入。“并列多入组”表示超出目标数量的细胞数。</p></article></section>""")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PBMC Marker Gap · 单细胞 RNA 与表面标志物</title>
 <style>{''.join(styles)}</style></head>
 <body><main><header>
-<p><b>10x GENOMICS　/　SINGLE-CELL DATA　/　01 DONOR</b></p>
+<p><b>10x GENOMICS　/　SINGLE-CELL DATA　/　1 DONOR</b></p>
 <h1>PBMC Marker Gap</h1>
 <h2 lang="zh">抗体标签读数靠前的细胞中，有多少未检出对应的 RNA？</h2>
 <p>Compare zero RNA counts in each marker’s high-tag group (orange) with all eligible cells (teal).

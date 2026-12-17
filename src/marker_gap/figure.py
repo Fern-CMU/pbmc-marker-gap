@@ -13,10 +13,15 @@ LINE = "#d8e4e8"
 BG = "#f1f6f7"
 
 
+def percent(fraction):
+    """Avoid rounding a custom target such as 7.5% to a whole percent."""
+    return f"{100 * fraction:g}%"
+
+
 def profile_names(cfg):
     low, high = sorted(cfg["sensitivity_fractions"])
     f = cfg["primary_fraction"]
-    return {"smaller": f"Top {low:.0%}", "primary": f"Top {f:.0%}", "larger": f"Top {high:.0%}",
+    return {"smaller": f"Top {percent(low)}", "primary": f"Top {percent(f)}", "larger": f"Top {percent(high)}",
             "relative": "By tag share", "qc": "Stricter QC"}
 
 
@@ -40,9 +45,9 @@ def draw(rows, qc):
     scenario = rows[0]["scenario"]
     f, n = float(rows[0]["fraction"]), int(rows[0]["n"])
     criterion = "share of non-control tags" if scenario == "relative" else "raw antibody tag count"
-    subtitle = f"Top {f:.0%} by {criterion} for each marker, including cutoff ties."
+    subtitle = f"Top {percent(f)} by {criterion} for each marker, including cutoff ties."
     if scenario == "qc":
-        subtitle += f"  ≥ {cfg['min_detected_genes']} genes and ≤ {cfg['max_mito_fraction']:.0%} mitochondrial RNA."
+        subtitle += f"  ≥ {cfg['min_detected_genes']} genes and ≤ {percent(cfg['max_mito_fraction'])} mitochondrial RNA."
     height = 323 + 58*len(rows)
     title = "How often is RNA undetected in cells with high tag counts?"
     if scenario == "relative":
