@@ -16,5 +16,5 @@ test:
 
 .PHONY: reproduce
 reproduce: test
-	"$(PYTHON)" -m snakemake --cores 2
+	HOME="$(CURDIR)/.cache/home" XDG_CACHE_HOME="$(CURDIR)/.cache" "$(PYTHON)" -m snakemake --cores 2
 	"$(PYTHON)" scripts/verify.py
