@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 845" width="1220" height="845" role="img" aria-labelledby="primary-title primary-desc">
+<title id="primary-title">How often is RNA undetected in cells with high tag counts?</title>
+<desc id="primary-desc">Top 10% by raw antibody tag count for each marker, including cutoff ties. The two dots show the percentage of cells with zero observed RNA for each matched gene in the high-tag group and in all eligible cells.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="42" text-anchor="start" font-size="16" font-weight="700" fill="#00766c">PBMC MARKER GAP    /    10x GENOMICS</text>
+<text x="1178" y="42" text-anchor="end" font-size="16" font-weight="700" fill="#476175">1 DONOR    /    7,864 CELLS    /    9 MARKERS</text>
+<text x="40" y="95" text-anchor="start" font-size="36" font-weight="700" fill="#142e40">How often is RNA undetected in cells with high tag counts?</text>
+<text x="42" y="131" text-anchor="start" font-size="19" font-weight="400" fill="#476175">Top 10% by raw antibody tag count for each marker, including cutoff ties.</text>
+<circle cx="51" cy="176" r="6.5" fill="#aa410f" stroke="#aa410f" stroke-width="3"/>
+<text x="70" y="182" text-anchor="start" font-size="18" font-weight="700" fill="#aa410f">High-tag group</text>
+<circle cx="266" cy="176" r="6.5" fill="white" stroke="#00766c" stroke-width="3"/>
+<text x="285" y="182" text-anchor="start" font-size="18" font-weight="700" fill="#00766c">All eligible cells</text>
+<text x="1178" y="182" text-anchor="end" font-size="18" font-weight="400" fill="#476175">Percentage with zero RNA counts</text>
+<text x="42" y="233" text-anchor="start" font-size="15" font-weight="700" fill="#476175">TAG</text>
+<text x="140" y="233" text-anchor="start" font-size="15" font-weight="700" fill="#476175">GENE</text>
+<text x="933" y="233" text-anchor="end" font-size="15" font-weight="700" fill="#476175">HIGH</text>
+<text x="1020" y="233" text-anchor="end" font-size="15" font-weight="700" fill="#476175">ALL</text>
+<text x="1178" y="233" text-anchor="end" font-size="15" font-weight="700" fill="#476175">ZERO / HIGH</text>
+<rect x="28" y="246" width="1164" height="58" rx="6" fill="#f1f6f7"/>
+<rect x="28" y="362" width="1164" height="58" rx="6" fill="#f1f6f7"/>
+<rect x="28" y="478" width="1164" height="58" rx="6" fill="#f1f6f7"/>
+<rect x="28" y="594" width="1164" height="58" rx="6" fill="#f1f6f7"/>
+<rect x="28" y="710" width="1164" height="58" rx="6" fill="#f1f6f7"/>
+<text x="265.0" y="233" text-anchor="middle" font-size="15" font-weight="400" fill="#476175">0%</text>
+<line x1="265.0" y1="246" x2="265.0" y2="768" stroke="#d8e4e8" stroke-width="1"/>
+<text x="406.5" y="233" text-anchor="middle" font-size="15" font-weight="400" fill="#476175">25%</text>
+<line x1="406.5" y1="246" x2="406.5" y2="768" stroke="#d8e4e8" stroke-width="1"/>
+<text x="548.0" y="233" text-anchor="middle" font-size="15" font-weight="400" fill="#476175">50%</text>
+<line x1="548.0" y1="246" x2="548.0" y2="768" stroke="#d8e4e8" stroke-width="1"/>
+<text x="689.5" y="233" text-anchor="middle" font-size="15" font-weight="400" fill="#476175">75%</text>
+<line x1="689.5" y1="246" x2="689.5" y2="768" stroke="#d8e4e8" stroke-width="1"/>
+<text x="831.0" y="233" text-anchor="middle" font-size="15" font-weight="400" fill="#476175">100%</text>
+<line x1="831.0" y1="246" x2="831.0" y2="768" stroke="#d8e4e8" stroke-width="1"/>
+<text x="42" y="282" text-anchor="start" font-size="21" font-weight="700" fill="#142e40">CD127</text>
+<text x="140" y="282" text-anchor="start" font-size="18" font-weight="400" fill="#476175">IL7R</text>
+<line x1="275.693" y1="275" x2="575.638" y2="275" stroke="#8eaab3" stroke-width="3"/>
+<circle cx="575.638" cy="275" r="6.5" fill="white" stroke="#00766c" stroke-width="3"/>
+<circle cx="275.693" cy="275" r="6.5" fill="#aa410f" stroke="#aa410f" stroke-width="3"/>
+<text x="933" y="282" text-anchor="end" font-size="20" font-weight="700" fill="#aa410f">1.9%</text>
+<text x="1020" y="282" text-anchor="end" font-size="19" font-weight="400" fill="#00766c">54.9%</text>
+<text x="1178" y="282" text-anchor="end" font-size="18" font-weight="400" fill="#142e40">15 / 794</text>
+<text x="42" y="340" text-anchor="start" font-size="21" font-weight="700" fill="#142e40">CD14</text>
+<text x="140" y="340" text-anchor="start" font-size="18" font-weight="400" fill="#476175">CD14</text>
+<line x1="275.788" y1="333" x2="681.871" y2="333" stroke="#8eaab3" stroke-width="3"/>
+<circle cx="681.871" cy="333" r="6.5" fill="white" stroke="#00766c" stroke-width="3"/>
+<circle cx="275.788" cy="333" r="6.5" fill="#aa410f" stroke="#aa410f" stroke-width="3"/>
+<text x="933" y="340" text-anchor="end" font-size="20" font-weight="700" fill="#aa410f">1.9%</text>
+<text x="1020" y="340" text-anchor="end" font-size="19" font-weight="400" fill="#00766c">73.7%</text>
+<text x="1178" y="340" text-anchor="end" font-size="18" font-weight="400" fill="#142e40">15 / 787</text>
+<text x="42" y="398" text-anchor="start" font-size="21" font-weight="700" fill="#142e40">CD8a</text>
+<text x="140" y="398" text-anchor="start" font-size="18" font-weight="400" fill="#476175">CD8A</text>
+<line x1="407.399" y1="391" x2="763.057" y2="391" stroke="#8eaab3" stroke-width="3"/>
+<circle cx="763.057" cy="391" r="6.5" fill="white" stroke="#00766c" stroke-width="3"/>
+<circle cx="407.399" cy="391" r="6.5" fill="#aa410f" stroke="#aa410f" stroke-width="3"/>
+<text x="933" y="398" text-anchor="end" font-size="20" font-weight="700" fill="#aa410f">25.2%</text>
+<text x="1020" y="398" text-anchor="end" font-size="19" font-weight="400" fill="#00766c">88.0%</text>
+<text x="1178" y="398" text-anchor="end" font-size="18" font-weight="400" fill="#142e40">198 / 787</text>
+<text x="42" y="456" text-anchor="start" font-size="21" font-weight="700" fill="#142e40">CD19</text>
+<text x="140" y="456" text-anchor="start" font-size="18" font-weight="400" fill="#476175">CD19</text>
+<line x1="608.052" y1="449" x2="807.825" y2="449" stroke="#8eaab3" stroke-width="3"/>
+<circle cx="807.825" cy="449" r="6.5" fill="white" stroke="#00766c" stroke-width="3"/>
+<circle cx="608.052" cy="449" r="6.5" fill="#aa410f" stroke="#aa410f" stroke-width="3"/>
+<text x="933" y="456" text-anchor="end" font-size="20" font-weight="700" fill="#aa410f">60.6%</text>
+<text x="1020" y="456" text-anchor="end" font-size="19" font-weight="400" fill="#00766c">95.9%</text>
+<text x="1178" y="456" text-anchor="end" font-size="18" font-weight="400" fill="#142e40">477 / 787</text>
+<text x="42" y="514" text-anchor="start" font-size="21" font-weight="700" fill="#142e40">TIGIT</text>
+<text x="140" y="514" text-anchor="start" font-size="18" font-weight="400" fill="#476175">TIGIT</text>
+<line x1="624.675" y1="507" x2="787.384" y2="507" stroke="#8eaab3" stroke-width="3"/>
+<circle cx="787.384" cy="507" r="6.5" fill="white" stroke="#00766c" stroke-width="3"/>
+<circle cx="624.675" cy="507" r="6.5" fill="#aa410f" stroke="#aa410f" stroke-width="3"/>
+<text x="933" y="514" text-anchor="end" font-size="20" font-weight="700" fill="#aa410f">63.5%</text>
+<text x="1020" y="514" text-anchor="end" font-size="19" font-weight="400" fill="#00766c">92.3%</text>
+<text x="1178" y="514" text-anchor="end" font-size="18" font-weight="400" fill="#142e40">516 / 812</text>
+<text x="42" y="572" text-anchor="start" font-size="21" font-weight="700" fill="#142e40">CD4</text>
+<text x="140" y="572" text-anchor="start" font-size="18" font-weight="400" fill="#476175">CD4</text>
+<line x1="635.381" y1="565" x2="697.345" y2="565" stroke="#8eaab3" stroke-width="3"/>
+<circle cx="697.345" cy="565" r="6.5" fill="white" stroke="#00766c" stroke-width="3"/>
+<circle cx="635.381" cy="565" r="6.5" fill="#aa410f" stroke="#aa410f" stroke-width="3"/>
+<text x="933" y="572" text-anchor="end" font-size="20" font-weight="700" fill="#aa410f">65.4%</text>
+<text x="1020" y="572" text-anchor="end" font-size="19" font-weight="400" fill="#00766c">76.4%</text>
+<text x="1178" y="572" text-anchor="end" font-size="18" font-weight="400" fill="#142e40">515 / 787</text>
+<text x="42" y="630" text-anchor="start" font-size="21" font-weight="700" fill="#142e40">CD56</text>
+<text x="140" y="630" text-anchor="start" font-size="18" font-weight="400" fill="#476175">NCAM1</text>
+<line x1="733.91" y1="623" x2="815.67" y2="623" stroke="#8eaab3" stroke-width="3"/>
+<circle cx="815.67" cy="623" r="6.5" fill="white" stroke="#00766c" stroke-width="3"/>
+<circle cx="733.91" cy="623" r="6.5" fill="#aa410f" stroke="#aa410f" stroke-width="3"/>
+<text x="933" y="630" text-anchor="end" font-size="20" font-weight="700" fill="#aa410f">82.8%</text>
+<text x="1020" y="630" text-anchor="end" font-size="19" font-weight="400" fill="#00766c">97.3%</text>
+<text x="1178" y="630" text-anchor="end" font-size="18" font-weight="400" fill="#142e40">652 / 787</text>
+<text x="42" y="688" text-anchor="start" font-size="21" font-weight="700" fill="#142e40">CD25</text>
+<text x="140" y="688" text-anchor="start" font-size="18" font-weight="400" fill="#476175">IL2RA</text>
+<line x1="783.538" y1="681" x2="823.587" y2="681" stroke="#8eaab3" stroke-width="3"/>
+<circle cx="823.587" cy="681" r="6.5" fill="white" stroke="#00766c" stroke-width="3"/>
+<circle cx="783.538" cy="681" r="6.5" fill="#aa410f" stroke="#aa410f" stroke-width="3"/>
+<text x="933" y="688" text-anchor="end" font-size="20" font-weight="700" fill="#aa410f">91.6%</text>
+<text x="1020" y="688" text-anchor="end" font-size="19" font-weight="400" fill="#00766c">98.7%</text>
+<text x="1178" y="688" text-anchor="end" font-size="18" font-weight="400" fill="#142e40">732 / 799</text>
+<text x="42" y="746" text-anchor="start" font-size="21" font-weight="700" fill="#142e40">PD-1</text>
+<text x="140" y="746" text-anchor="start" font-size="18" font-weight="400" fill="#476175">PDCD1</text>
+<line x1="790.571" y1="739" x2="825.53" y2="739" stroke="#8eaab3" stroke-width="3"/>
+<circle cx="825.53" cy="739" r="6.5" fill="white" stroke="#00766c" stroke-width="3"/>
+<circle cx="790.571" cy="739" r="6.5" fill="#aa410f" stroke="#aa410f" stroke-width="3"/>
+<text x="933" y="746" text-anchor="end" font-size="20" font-weight="700" fill="#aa410f">92.9%</text>
+<text x="1020" y="746" text-anchor="end" font-size="19" font-weight="400" fill="#00766c">99.0%</text>
+<text x="1178" y="746" text-anchor="end" font-size="18" font-weight="400" fill="#142e40">741 / 798</text>
+<text x="42" y="803" text-anchor="start" font-size="17" font-weight="400" fill="#476175">Each gene is compared within the same sample. High-tag groups are nested within all eligible cells.</text>
+<text x="42" y="829" text-anchor="start" font-size="17" font-weight="400" fill="#476175">A zero means no RNA molecule was observed. The tag threshold is relative and can include background signal.</text>
+</g>
+</svg>

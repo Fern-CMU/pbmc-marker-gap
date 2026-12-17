@@ -1,0 +1,18 @@
+{
+  "source_cells": 7865,
+  "paired_cells": 7864,
+  "excluded": 1,
+  "qc_cells": 7411,
+  "pairs": 9,
+  "median_rna_umi": 3648.0,
+  "median_adt_umi": 5817.0,
+  "settings": {
+    "primary_fraction": 0.1,
+    "sensitivity_fractions": [
+      0.05,
+      0.2
+    ],
+    "min_detected_genes": 500,
+    "max_mito_fraction": 0.1
+  }
+}
