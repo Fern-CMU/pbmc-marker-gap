@@ -1,0 +1,11 @@
+{
+  "study": "10k PBMCs from a Healthy Donor - Gene Expression with a Panel of TotalSeq-B Antibodies",
+  "provider": "10x Genomics",
+  "published": "2018-11-19",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "landing_page": "https://www.10xgenomics.com/datasets/10-k-pbm-cs-from-a-healthy-donor-gene-expression-and-cell-surface-protein-3-standard-3-0-0",
+  "url": "https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_10k_protein_v3/pbmc_10k_protein_v3_filtered_feature_bc_matrix.h5",
+  "sha256": "6d69deb9c1868e6441996e1593fce74e5a3222bdee834bc90e1b77581991eb1e",
+  "donors": 1,
+  "cells": 7865
+}
