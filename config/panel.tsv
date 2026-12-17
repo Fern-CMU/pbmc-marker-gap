@@ -1,4 +1,4 @@
-marker	gene	antibody_id
+marker	gene	antibody_name
 CD4	CD4	CD4_TotalSeqB
 CD8a	CD8A	CD8a_TotalSeqB
 CD14	CD14	CD14_TotalSeqB

@@ -19,3 +19,36 @@ targets in this panel. No gene was selected by its correlation.
 | CD16 | Two related [receptor genes](https://pubmed.ncbi.nlm.nih.gov/2526846/) complicate a one-to-one comparison. |
 | CD45RA and CD45RO | The gene-level matrix cannot distinguish [PTPRC isoforms](https://pubmed.ncbi.nlm.nih.gov/16172127/). |
 | IgG1, IgG2a and IgG2b | Isotype controls, retained as a combined count for context. |
+
+## What changed in the extract
+
+[scripts/extract.py](../scripts/extract.py) reads the sparse matrix one
+barcode at a time. The retained count columns are integers, with no
+normalization, rounding or imputation. The unchanged barcode links both
+modalities. Each tag must match the 10x antibody feature ID and name.
+
+- **rna_umi** sums all 33,538 gene features. **genes** counts detected genes.
+- **mt_umi** sums gene features whose symbols start with MT-.
+- **adt_umi** sums all 17 antibody features. **igg_umi** sums the three
+  isotype controls, identified from the control suffix in the feature name.
+- **rna_** and **adt_** columns give counts for each matched gene and tag.
+
+One barcode has no antibody counts. It remains in the extract and is removed
+when defining the paired analysis cohort. The source is already filtered
+by Cell Ranger. No signal from empty droplets was available for background
+estimation. There is no explicit doublet removal in this analysis.
+
+## Verify the original HDF5 conversion
+
+From the repository root with Python 3.12, the optional commands below use
+a fresh virtual environment and fetch the pinned 21 MiB source file.
+
+~~~sh
+python3.12 -m venv .venv-extract
+.venv-extract/bin/python -m pip install -r requirements-extract.txt
+.venv-extract/bin/python scripts/extract.py
+~~~
+
+Use the optional argument **--source FILE** for a local HDF5 copy. The
+extractor verifies its SHA-256 and compares the rebuilt table byte for byte
+without overwriting the snapshot. To write a separate copy, use **--output FILE**.
