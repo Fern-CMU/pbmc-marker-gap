@@ -13,3 +13,8 @@ analyze:
 
 test:
 	"$(PYTHON)" -m unittest discover -s tests
+
+.PHONY: reproduce
+reproduce: test
+	"$(PYTHON)" -m snakemake --cores 2
+	"$(PYTHON)" scripts/verify.py
